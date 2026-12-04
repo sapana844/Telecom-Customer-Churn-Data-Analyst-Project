@@ -257,3 +257,4 @@ customer-churn-analysis-sql-powerbi/
 This project demonstrates an end-to-end Data Analytics workflow by transforming raw customer data into actionable business insights through SQL analysis and Power BI visualization.
 
 The analysis identified contract type, customer tenure, monthly charges, and payment methods as major factors influencing customer churn, helping businesses make data-driven retention decisions.
+Sreenshot:<img width="1320" height="730" alt="Screenshot 2026-12-04 181342" src="https://github.com/user-attachments/assets/c6604ea8-3b67-4ada-97c4-3d56d7a6d6e8" />
